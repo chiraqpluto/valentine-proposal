@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div id="question-screen">
+            <img src="assets/ask.png" alt="Please?" class="gif-sticker">
+            <h1>Will you be my Valentine? 🌹</h1>
+            <p>I promise I won't debug on date night...</p>
+            
+            <div class="btn-container">
+                <button id="yes-btn">Yes! 😍</button>
+                <button id="no-btn">No 😢</button>
+            </div>
+        </div>
+
+        <div id="success-screen" class="hidden">
+            <img src="assets/celebrate.png" alt="Yay!" class="gif-sticker">
+            <h1>YAYYY! See you on the 14th! ❤️</h1>
+            <p>(Screenshot this and send it to me!)</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
